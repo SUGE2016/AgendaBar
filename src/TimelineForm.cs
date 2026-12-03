@@ -44,7 +44,7 @@ sealed class TimelineForm : Form {
         Icon=AppIcon.Load();Text="日程 · AgendaBar"; AccessibleName="横向日程时间轴";
         FormBorderStyle=FormBorderStyle.None; AutoScaleMode=AutoScaleMode.None;
         ClientSize=new Size(320,58); BackColor=Color.FromArgb(20,25,35); DoubleBuffered=true;
-        ShowInTaskbar=true; TopMost=true; StartPosition=FormStartPosition.Manual;
+        ShowInTaskbar=false; TopMost=true; StartPosition=FormStartPosition.Manual;
         var connection=new ToolStripMenuItem("日历源设置…");connection.Click+=async(s,e)=>{
             using(var dialog=new ConnectionForm())dialog.ShowDialog(this);
             snapshot=AgendaData.ReadCache();await RefreshAgenda();
@@ -101,7 +101,8 @@ sealed class TimelineForm : Form {
         path.AddArc(r.Left,r.Top,d,d,180,90);path.AddArc(r.Right-d,r.Top,d,d,270,90);
         path.AddArc(r.Right-d,r.Bottom-d,d,d,0,90);path.AddArc(r.Left,r.Bottom-d,d,d,90,90);path.CloseFigure();return path;
     }
-    protected override CreateParams CreateParams {get {var cp=base.CreateParams;cp.ExStyle|=0x80000;return cp;}}
+    // TOOLWINDOW keeps the widget out of the taskbar and Alt+Tab; retain per-pixel alpha.
+    protected override CreateParams CreateParams {get {var cp=base.CreateParams;cp.ExStyle=(cp.ExStyle|0x80000|0x80)&~0x40000;return cp;}}
     protected override void OnSizeChanged(EventArgs e){base.OnSizeChanged(e);QueueFrame();}
     protected override void OnShown(EventArgs e){base.OnShown(e);QueueFrame();}
     protected override void OnInvalidated(InvalidateEventArgs e){base.OnInvalidated(e);QueueFrame();}
