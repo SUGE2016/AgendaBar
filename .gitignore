@@ -1,0 +1,13 @@
+bin/
+obj/
+artifacts/
+.build/
+*.user
+*.private.*
+*.local.json
+.env
+.env.*
+settings.json
+calendar*.json
+position.txt
+!examples/calendar.sample.json

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0e1728"/><stop offset="1" stop-color="#192c40"/></linearGradient><linearGradient id="line"><stop stop-color="#60d5da"/><stop offset="1" stop-color="#b3a2ed"/></linearGradient></defs>
+<rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+<circle cx="1060" cy="30" r="240" fill="#65dce0" opacity=".035"/>
+<g font-family="Segoe UI,Microsoft YaHei UI,sans-serif"><text x="64" y="76" fill="#79dadd" font-size="17" letter-spacing="5">YOUR DAY. IN SIGHT.</text>
+<text x="60" y="153" fill="#f4f8fc" font-size="62" font-weight="700">AgendaBar</text>
+<text x="64" y="211" fill="#dae5ee" font-size="29">把下一件事，放在眼前。</text>
+<text x="64" y="273" fill="#91a9bd" font-size="17">Windows 桌面日程条 · 多种日历源 · 点击展开详情</text></g>
+<g transform="translate(762 91)"><path d="M0 146H353" stroke="#51647b" stroke-width="2"/>
+<g stroke="#51647b"><path d="M0 138V154M70 138V154M140 138V154M210 138V154M280 138V154M350 138V154"/></g>
+<rect x="45" y="62" width="145" height="19" rx="7" fill="#60d5da"/>
+<rect x="113" y="88" width="108" height="19" rx="7" fill="#b3a2ed"/>
+<rect x="246" y="62" width="89" height="19" rx="7" fill="#dda865"/>
+<path d="M30 36V158" stroke="#f18b87" stroke-width="3"/><circle cx="30" cy="36" r="5" fill="#f18b87"/>
+<path d="M0 0H349" stroke="url(#line)" stroke-width="3" opacity=".6"/>
+</g></svg>

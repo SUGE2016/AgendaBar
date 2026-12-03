@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net472</TargetFramework><UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>AgendaBar</AssemblyName><Version>0.1.0</Version><PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\</OutputPath><AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <LangVersion>7.3</LangVersion><Nullable>disable</Nullable><Optimize>true</Optimize><Deterministic>true</Deterministic>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <ApplicationIcon>assets\icon.ico</ApplicationIcon><ApplicationManifest>src\app.manifest</ApplicationManifest><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Ical.Net" Version="5.2.4" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.Net.Http"/><Reference Include="System.Web.Extensions"/><Reference Include="System.IO.Compression"/><Reference Include="System.IO.Compression.FileSystem"/>
+    <EmbeddedResource Include="assets\icon.ico" LogicalName="AgendaBar.Icon"/><Compile Include="src\*.cs"/>
+  </ItemGroup>
+</Project>
